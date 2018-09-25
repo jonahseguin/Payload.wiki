@@ -6,11 +6,11 @@
 
 ***
 
-### [Profile Cache](https://github.com/jonahseguin/Payload/wiki/Using-the-Profile-Cache)
+### How To: [Profile Cache](https://github.com/jonahseguin/Payload/wiki/Using-the-Profile-Cache)
 
-### [Object Cache](https://github.com/jonahseguin/Payload/wiki/Using-the-Object-Cache)
+### How To: [Object Cache](https://github.com/jonahseguin/Payload/wiki/Using-the-Object-Cache)
 
-### [Simple Cache](https://github.com/jonahseguin/Payload/wiki/Using-the-Simple-Cache)
+### How To: [Simple Cache](https://github.com/jonahseguin/Payload/wiki/Using-the-Simple-Cache)
 
 ***
 
