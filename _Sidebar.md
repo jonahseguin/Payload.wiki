@@ -15,3 +15,5 @@
 ***
 
 ### by [Jonah Seguin](https://jonahseguin.com)
+
+Copyright (c) 2018 Jonah Seguin.  All rights reserved.
