@@ -3,7 +3,7 @@
 
 ***
 
-### [Getting Started](https://github.com/jonahseguin/Payload/wiki/Getting-Started)
+### Read First: [Getting Started](https://github.com/jonahseguin/Payload/wiki/Getting-Started)
 
 ***
 
